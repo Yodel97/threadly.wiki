@@ -1,0 +1,1 @@
+Resources that will help in building this application. 
